@@ -1,0 +1,17 @@
+PASS XML и ссылки: MaterialLab.Domain.csproj
+PASS XML и ссылки: MaterialLab.API.csproj
+PASS XML и ссылки: MaterialLab.Infrastructure.csproj
+PASS XML и ссылки: MaterialLab.Front.csproj
+PASS JSON: MaterialLab.API/appsettings.json
+PASS JSON: MaterialLab.Front/appsettings.json
+PASS JSON: MaterialLab.Front/Properties/launchSettings.json
+PASS JSON: MaterialLab.API/Properties/launchSettings.json
+PASS диаграмма: 06_architecture.png
+PASS диаграмма: 03_activity.png
+PASS диаграмма: 02_use_cases.png
+PASS диаграмма: 01_concept.png
+PASS диаграмма: 04_capabilities.png
+PASS диаграмма: 05_classes.png
+PASS наличие всех пяти операций репозитория и вызовов контроллера
+NOT RUN: dotnet restore/build, HTTP, Blazor UI — .NET SDK отсутствует; DNS для dot.net недоступен.
+Версия Plus: добавлены проверки 401/403 в сценарий; выполнение не подтверждено, .NET SDK отсутствует.

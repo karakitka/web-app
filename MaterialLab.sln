@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialLab.Domain", "MaterialLab.Domain\MaterialLab.Domain.csproj", "{111EC029-AFF7-4B5C-B29C-E2C865029122}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialLab.Infrastructure", "MaterialLab.Infrastructure\MaterialLab.Infrastructure.csproj", "{0E1CDBB3-27F7-4B2A-B85B-FEFE07F626A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialLab.API", "MaterialLab.API\MaterialLab.API.csproj", "{7D72B4F8-8262-4FBF-916A-097725972679}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialLab.Front", "MaterialLab.Front\MaterialLab.Front.csproj", "{97FA7CBB-08CF-4CCB-BFCC-9F0DC94CDBFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{111EC029-AFF7-4B5C-B29C-E2C865029122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{111EC029-AFF7-4B5C-B29C-E2C865029122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{111EC029-AFF7-4B5C-B29C-E2C865029122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{111EC029-AFF7-4B5C-B29C-E2C865029122}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E1CDBB3-27F7-4B2A-B85B-FEFE07F626A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E1CDBB3-27F7-4B2A-B85B-FEFE07F626A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E1CDBB3-27F7-4B2A-B85B-FEFE07F626A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E1CDBB3-27F7-4B2A-B85B-FEFE07F626A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D72B4F8-8262-4FBF-916A-097725972679}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D72B4F8-8262-4FBF-916A-097725972679}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D72B4F8-8262-4FBF-916A-097725972679}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D72B4F8-8262-4FBF-916A-097725972679}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97FA7CBB-08CF-4CCB-BFCC-9F0DC94CDBFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97FA7CBB-08CF-4CCB-BFCC-9F0DC94CDBFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97FA7CBB-08CF-4CCB-BFCC-9F0DC94CDBFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97FA7CBB-08CF-4CCB-BFCC-9F0DC94CDBFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
